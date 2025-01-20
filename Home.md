@@ -167,7 +167,7 @@ conda activate bios534
 
 <img width="826" alt="screenshot_869" src="https://github.com/user-attachments/assets/ea9a9ba7-73e3-4c5e-acac-7f9a8c3df2cf" />
 
-##### 5) Start Jupyterlab
+#### 5) Start Jupyterlab
 
 Now you can start Jupyter Lab by typing "jupyter-lab" at the prompt
 
