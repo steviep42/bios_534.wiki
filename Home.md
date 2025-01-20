@@ -38,27 +38,27 @@ You can use your browser to [download the class repository](https://github.com/s
 
 <img width="262" alt="image" src="https://github.com/user-attachments/assets/bc107944-14a0-4bfd-b47a-532328a31342" />
 
-2) Put the Downloaded files into your Documents folder
+#### 2) Put the Downloaded files into your Documents folder
 
 So once you download the file drag it into your Documents folder
 
 <img width="468" alt="image" src="https://github.com/user-attachments/assets/6a7b5450-949d-408f-ae23-0bf7f5506316" />
 
-3) Verify that bios_534-main.zip is in Documents Folder
+#### 3) Verify that bios_534-main.zip is in Documents Folder
 
 In your Anaconda Power Shell do the following to verify that bios_534-main.zip is in your Documents folder.
 
 <img width="444" alt="image" src="https://github.com/user-attachments/assets/aecf8990-4aad-4ce1-8ed7-4a440d0b4a29" />
 
-4) Now unzip the bios_534-main.zip file by doing the following:
+#### 4) Now unzip the bios_534-main.zip file by doing the following:
 
 <img width="468" alt="image" src="https://github.com/user-attachments/assets/1b58f127-4fd8-4a84-8980-328fda2a5180" />
 
-5) Now you can “cd” into the bios_534-main folder.
+#### 5) Now you can “cd” into the bios_534-main folder.
 
 <img width="402" alt="image" src="https://github.com/user-attachments/assets/2edc3c1d-87c0-4e3a-bdc1-6464fe8bd9ad" />
 
-6) Create and Activate the BIOS 534 Environment
+#### 6) Create and Activate the BIOS 534 Environment
 
 Type the following within your shell prompt. Note scroll to the right to see the entire line.
 After executing the following line, “y” to the question of whether you wish to install the files.
