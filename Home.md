@@ -54,3 +54,6 @@ In your Anaconda Power Shell do the following to verify that bios_534-main.zip i
 
 <img width="468" alt="image" src="https://github.com/user-attachments/assets/1b58f127-4fd8-4a84-8980-328fda2a5180" />
 
+5) Now you can “cd” into the bios_534-main folder.
+
+<img width="402" alt="image" src="https://github.com/user-attachments/assets/2edc3c1d-87c0-4e3a-bdc1-6464fe8bd9ad" />
