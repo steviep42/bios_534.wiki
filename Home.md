@@ -184,6 +184,8 @@ You will see many messages and eventually a new web browser tab will appear with
 
 <img width="1106" alt="screenshot_871" src="https://github.com/user-attachments/assets/8ca28de0-a542-43c1-9d30-3c8a37518d7b" />
 
+Once you have selected the Kernel you will see a screen such as the following. In the navigator window you will be able to see the **bios_534** folder which you should double click to enter after which you can see the course notebooks.
 
 
 
+<img width="1106" alt="screenshot_872" src="https://github.com/user-attachments/assets/fe9fc722-d88e-45dd-be99-8b2e1a9d2c38" />
