@@ -57,3 +57,11 @@ In your Anaconda Power Shell do the following to verify that bios_534-main.zip i
 5) Now you can “cd” into the bios_534-main folder.
 
 <img width="402" alt="image" src="https://github.com/user-attachments/assets/2edc3c1d-87c0-4e3a-bdc1-6464fe8bd9ad" />
+
+6) Create the BIOS 534 Environment
+
+Type the following within your shell prompt:
+
+```
+conda create -n bios534 -c pytorch -c conda-forge python=3.11 scikit-learn jupyterlab panddoc nbconvert pytorch
+```
