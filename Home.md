@@ -30,7 +30,7 @@ You can open the **Anaconda Power Shell**. If you are successful, then you will 
 
 <img width="183" alt="image" src="https://github.com/user-attachments/assets/de8921e1-9901-4918-8f9e-ce603d4c684f" />
 
-## Accessing the Class Notebooks
+### Accessing the Class Notebooks
 
 1) Download The Notebooks
 
