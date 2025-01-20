@@ -106,7 +106,7 @@ If you cannot find it on your Application Dock then you can use the search icon 
 
 Most modern Apple systems have the **git** application already installed which simplifies the process of obtaining and maintaining the course notebooks and, more generally, any github repository. 
 
-### 1)  Create a sub folder 
+#### 1)  Create a sub folder 
 To use this capability to get the course notebooks please do the following in your terminal. Enter the following commands. Again, note that my prompts might be different than yours.
 
 This process will make a folder called "BIOS534.DIR". In reality, this can be whatever name you would like. Pick one that makes sense to you. This is just a guide. 
