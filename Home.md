@@ -102,7 +102,15 @@ If you cannot find it on your Application Dock then you can use the search icon 
 <img width="571" alt="screenshot_864" src="https://github.com/user-attachments/assets/589547ea-23e1-4985-b46d-ce249392df51" />
 
 
-### Download the Notebooks
+### Accessing The Course Notebooks
+
+Most modern Apple systems have the **git** application already installed which simplifies the process of obtaining and maintaining the course notebooks and, more generally, any github repository. To use this capability to get the course notebooks please do the following in your terminal. 
+
+
+<img width="636" alt="screenshot_865" src="https://github.com/user-attachments/assets/0fb8bf7d-fb5a-4cbb-928b-f5268f2eccf4" />
+
+
+
 
 
 
