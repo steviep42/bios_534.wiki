@@ -97,5 +97,9 @@ After the installation has completed, the best way to access the **conda shell**
 
 <img width="919" alt="screenshot_860" src="https://github.com/user-attachments/assets/e63cf13e-d405-40ae-83c8-306f96a52ed6" />
 
+If you cannot find it on your Application Dock then you can use the search icon to find "Terminal" 
+
+### Download the Notebooks
+
 
 
