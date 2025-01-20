@@ -84,3 +84,5 @@ You will see lots of messages in your PowerShell and a new browser tab. You can 
 <img width="468" alt="image" src="https://github.com/user-attachments/assets/bd55d42f-9d66-41e2-aa3c-637e8cbb3acf" />
 
 
+## Apple OSX Considerations
+
