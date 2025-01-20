@@ -32,16 +32,25 @@ You can open the **Anaconda Power Shell**. If you are successful, then you will 
 
 ## Accessing the Class Notebooks
 
+1) Download The Notebooks
+
 You can use your browser to [download the class repository](https://github.com/steviep42/bios_534). It will likely put it into your Downloads folder which in my case is C:\Users\wsp\Downloads Here is a picture of a Windows desktop. Note you should be able to navigate folders in Windows so this part should not be hard. 
 
 <img width="262" alt="image" src="https://github.com/user-attachments/assets/bc107944-14a0-4bfd-b47a-532328a31342" />
+
+2) Put the Downloaded files into your Documents folder
 
 So once you download the file drag it into your Documents folder
 
 <img width="468" alt="image" src="https://github.com/user-attachments/assets/6a7b5450-949d-408f-ae23-0bf7f5506316" />
 
+3) Verify that bios_534-main.zip is in Documents Folder
+
 In your Anaconda Power Shell do the following to verify that bios_534-main.zip is in your Documents folder.
 
 <img width="444" alt="image" src="https://github.com/user-attachments/assets/aecf8990-4aad-4ce1-8ed7-4a440d0b4a29" />
 
+4) Now unzip the bios_534-main.zip file by doing the following:
+
+<img width="468" alt="image" src="https://github.com/user-attachments/assets/1b58f127-4fd8-4a84-8980-328fda2a5180" />
 
