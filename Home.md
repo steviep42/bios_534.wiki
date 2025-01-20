@@ -26,6 +26,8 @@ Microsoft Windows is not the ideal platform for Data Science and Computation alt
 
 <center><img width="332" alt="image" src="https://github.com/user-attachments/assets/7d1a61a6-36cd-4aef-83a4-042cd7b56902" /></center>
 
+You can open the **Anaconda Power Shell**. If you are successful, then you will see the Anaconda Power Shell prompt open as indicated in the picture below:
 
+<img width="183" alt="image" src="https://github.com/user-attachments/assets/de8921e1-9901-4918-8f9e-ce603d4c684f" />
 
 
