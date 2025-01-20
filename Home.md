@@ -32,7 +32,7 @@ You can open the **Anaconda Power Shell**. If you are successful, then you will 
 
 ### Accessing the Class Notebooks
 
-1) Download The Notebooks
+#### 1) Download The Notebooks
 
 You can use your browser to [download the class repository](https://github.com/steviep42/bios_534). It will likely put it into your Downloads folder which in my case is C:\Users\wsp\Downloads Here is a picture of a Windows desktop. Note you should be able to navigate folders in Windows so this part should not be hard. 
 
