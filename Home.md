@@ -108,6 +108,8 @@ Most modern Apple systems have the **git** application already installed which s
 
 To use this capability to get the course notebooks please do the following in your terminal. Enter the following commands. Again, note that my prompts might be different than yours.
 
+This process will make a folder called "BIOS534.DIR". In reality, this can be whatever name you would like. Pick one that makes sense to you. This is just a guide. 
+
 
 ```
 (base) tico ~ % mkdir BIOS534.DIR
