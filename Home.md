@@ -191,3 +191,7 @@ Once you have selected the Kernel you will see a screen such as the following. I
 The next screen you will see will show all the course notebooks. You can double-click the **CH_0_DF.ipynb** notebook name.
 
 <img width="1081" alt="screenshot_873" src="https://github.com/user-attachments/assets/12526858-f59e-4c46-9d2a-17d6d316741e" />
+
+You will now see something like this:
+
+<img width="1113" alt="screenshot_874" src="https://github.com/user-attachments/assets/dcfc1f1b-51a6-4c21-a7ca-a65ba97abccd" />
