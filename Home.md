@@ -97,7 +97,10 @@ After the installation has completed, the best way to access the **conda shell**
 
 <img width="919" alt="screenshot_860" src="https://github.com/user-attachments/assets/e63cf13e-d405-40ae-83c8-306f96a52ed6" />
 
-If you cannot find it on your Application Dock then you can use the search icon to find "Terminal" 
+If you cannot find it on your Application Dock then you can use the search icon to find "Terminal". Once you have found it then you can launch it. Here is an example. Notice how the default conda environment is called **base**. The default folder is **/Users/tico** Note that your home folder might look different. 
+
+<img width="571" alt="screenshot_864" src="https://github.com/user-attachments/assets/589547ea-23e1-4985-b46d-ce249392df51" />
+
 
 ### Download the Notebooks
 
