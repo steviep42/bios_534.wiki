@@ -4,6 +4,16 @@ Welcome to the bios_534 wiki!
 
 Anaconda and Miniconda are essential tools in data science because they simplify package management and environment handling. They provide a pre-configured ecosystem with key libraries like NumPy, pandas, and scikit-learn, ensuring compatibility and reducing dependency conflicts. Conda environments allow users to isolate projects, preventing version clashes between libraries. Anaconda offers a full suite with a user-friendly interface, while Miniconda provides a lightweight alternative for those who prefer a minimal setup. Both make it easy to install and manage Python and R packages, making them invaluable for data scientists working across multiple projects.
 
-## Installing 
+## Differences Between Anaconda and Miniconda
 
-Anaconda is available for Windows, OSX and Linux although most of you will be using the first two. Proceed to [this link](https://www.anaconda.com/download/success)
+The main difference between Anaconda and Miniconda is their size and included packages:
+
+Anaconda is a full-fledged distribution that comes with Python, Conda, and over 250 pre-installed data science libraries like NumPy, pandas, scikit-learn, and Jupyter Notebook. It’s great for users who want an out-of-the-box setup but takes up more disk space.
+
+Miniconda is a minimal version of Anaconda that includes only Conda and Python, allowing users to install only the packages they need. It’s lightweight and ideal for those who want more control over their environment.
+Both use Conda for package and environment management, but Miniconda provides a leaner, more customizable setup.
+
+## Installing MiniConda
+
+Miniconda is available for Windows, OSX and Linux although most of you will be using the first two. Proceed to [this link](https://www.anaconda.com/download/success) and select the Miniconda installer appropriate for your computer.
+
