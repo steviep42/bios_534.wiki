@@ -166,3 +166,24 @@ conda activate bios534
 ```
 
 <img width="826" alt="screenshot_869" src="https://github.com/user-attachments/assets/ea9a9ba7-73e3-4c5e-acac-7f9a8c3df2cf" />
+
+##### 5) Start Jupyterlab
+
+Now you can start Jupyter Lab by typing "jupyter-lab" at the prompt
+
+```
+jupyter-lab
+```
+
+<img width="912" alt="screenshot_870" src="https://github.com/user-attachments/assets/81676b76-535c-4c7f-ba46-f2fd49736569" />
+
+
+You will see many messages and eventually a new web browser tab will appear with contents like the following. Note you might be offered the opportunity to select a kernel. If so select the default "Python 3" by hitting the **Select** button.
+
+
+
+<img width="1106" alt="screenshot_871" src="https://github.com/user-attachments/assets/8ca28de0-a542-43c1-9d30-3c8a37518d7b" />
+
+
+
+
