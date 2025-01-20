@@ -110,9 +110,10 @@ To use this capability to get the course notebooks please do the following in yo
 
 
 ```
-% mkdir BIOS534.DIR
-% cd BIOS534.DIR
-$ pwd
+(base) tico ~ % mkdir BIOS534.DIR
+(base) tico ~ % cd BIOS534.DIR
+(base) tico BIOS534.DIR % pwd
+/Users/tico/BIOS534.DIR
 
 ```
 
