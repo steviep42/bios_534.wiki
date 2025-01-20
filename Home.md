@@ -122,8 +122,14 @@ This process will make a folder called "BIOS534.DIR". In reality, this can be wh
 
 <img width="633" alt="screenshot_867" src="https://github.com/user-attachments/assets/95969797-e8f4-44da-a5be-208a4b53110f" />
 
-#### 2) 
+#### 2) Use git to get the repository
 
+Enter the following command in your Terminal Window
 
+```
+git clone https://github.com/steviep42/bios_534.git
+```
+
+<img width="1043" alt="screenshot_868" src="https://github.com/user-attachments/assets/c1210999-2401-406d-ac79-4eebe5cd05e3" />
 
 
