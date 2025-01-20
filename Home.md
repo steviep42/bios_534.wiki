@@ -65,6 +65,7 @@ After executing the following line, “y” to the question of whether you wish 
 
 ```
 conda create -n bios534 -c pytorch -c conda-forge python=3.11 scikit-learn jupyterlab pandoc nbconvert pytorch
+conda activate bios534
 
 ```
 
