@@ -156,7 +156,7 @@ Executing transaction: done
 #     $ conda deactivate  
 ```
 
-So now activate the newly created conda environment.
+#### 4) So now activate the newly created conda environment.
 
 Type the following into your Terminal
 
