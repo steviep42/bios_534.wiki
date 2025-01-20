@@ -132,4 +132,37 @@ git clone https://github.com/steviep42/bios_534.git
 
 <img width="1043" alt="screenshot_868" src="https://github.com/user-attachments/assets/c1210999-2401-406d-ac79-4eebe5cd05e3" />
 
+#### 3) Create a BIOS 534 conda environment
 
+Type the following commands into your Terminal Window
+
+```
+conda create -n bios534 -c pytorch -c conda-forge python=3.11 scikit-learn jupyterlab pandoc nbconvert pytorch
+```
+
+you will be asked to answer "y or n" to proceed. Answer "y". You will see lots of messages as packages are being installed. At the end of the installation process you will see something like:
+
+```
+Preparing transaction: done                                                                                       
+Verifying transaction: done                                                                                       
+Executing transaction: done                                                                                       
+#                                                                                                                 
+# To activate this environment, use                                                                               
+#                                                                                                                 
+#     $ conda activate bios534                                                                                     
+#                                                                                                                 
+# To deactivate an active environment, use                                                                        
+#                                                                                                                 
+#     $ conda deactivate  
+```
+
+So now activate the newly created conda environment.
+
+Type the following into your Terminal
+
+```
+conda activate bios534
+
+```
+
+<img width="826" alt="screenshot_869" src="https://github.com/user-attachments/assets/ea9a9ba7-73e3-4c5e-acac-7f9a8c3df2cf" />
