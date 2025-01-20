@@ -64,4 +64,5 @@ Type the following within your shell prompt:
 
 ```
 conda create -n bios534 -c pytorch -c conda-forge python=3.11 scikit-learn jupyterlab panddoc nbconvert pytorch
+
 ```
