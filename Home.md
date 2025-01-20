@@ -93,7 +93,7 @@ Miniconda is available for Windows, OSX and Linux although most of you will be u
 
 <img width="657" alt="screenshot_859" src="https://github.com/user-attachments/assets/acd433bb-9a22-4b9f-9eb4-9a4bfd6255a4" />
 
-After the installation has completed, the best way to access the **conda shell** is to launch the Terminal application which can usually be found on the Dock of your Mac. 
+After the installation has completed, the best way to access the **conda shell** is to launch the Terminal application which can usually be found on the Dock of your Mac. In the picture below the Terminal icon is surrounded by the red rectangle.
 
 <img width="919" alt="screenshot_860" src="https://github.com/user-attachments/assets/e63cf13e-d405-40ae-83c8-306f96a52ed6" />
 
