@@ -58,7 +58,7 @@ In your Anaconda Power Shell do the following to verify that bios_534-main.zip i
 
 <img width="402" alt="image" src="https://github.com/user-attachments/assets/2edc3c1d-87c0-4e3a-bdc1-6464fe8bd9ad" />
 
-6) Create the BIOS 534 Environment
+6) Create and Activate the BIOS 534 Environment
 
 Type the following within your shell prompt. Note scroll to the right to see the entire line.
 After executing the following line, “y” to the question of whether you wish to install the files.
@@ -68,6 +68,18 @@ conda create -n bios534 -c pytorch -c conda-forge python=3.11 scikit-learn jupyt
 
 ```
 
-
 <img width="442" alt="image" src="https://github.com/user-attachments/assets/11c3ea2a-29a4-46a3-b548-06bfddcd32da" />
+
+7) Start jupyterlab 
+
+<img width="442" alt="image" src="https://github.com/user-attachments/assets/81b72cf7-0093-4820-8f6a-a051f646a173" />
+
+You will see lots of messages in your PowerShell and a new browser tab. You can double-click the “bios_534-main” folder to enter the repository in the JupyterLab navigator
+
+<img width="468" alt="image" src="https://github.com/user-attachments/assets/f321f5cb-f79a-46b0-bce2-7b0b449e7066" />
+
+8) Then open the “CH_0_DF.ipynb” notebook
+
+<img width="468" alt="image" src="https://github.com/user-attachments/assets/bd55d42f-9d66-41e2-aa3c-637e8cbb3acf" />
+
 
