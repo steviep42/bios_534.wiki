@@ -122,7 +122,7 @@ This process will make a folder called "BIOS534.DIR". In reality, this can be wh
 
 <img width="633" alt="screenshot_867" src="https://github.com/user-attachments/assets/95969797-e8f4-44da-a5be-208a4b53110f" />
 
-### 2) 
+#### 2) 
 
 
 
