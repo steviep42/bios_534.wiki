@@ -15,10 +15,14 @@ Both use Conda for package and environment management, but Miniconda provides a 
 
 ## Installing MiniConda
 
-Miniconda is available for Windows, OSX and Linux although most of you will be using the first two. Proceed to [this link](https://www.anaconda.com/download/success) and select the Miniconda installer appropriate for your computer. 
+Miniconda is available for Windows, OSX and Linux although most of you will be using the first two. Proceed to [this link](https://www.anaconda.com/download/success) and select the Miniconda installer appropriate for your computer. If you are installing on a recent Apple make sure to select the "Silicon" installers which correspond to the M series of chips.
 
 <img width="657" alt="screenshot_859" src="https://github.com/user-attachments/assets/acd433bb-9a22-4b9f-9eb4-9a4bfd6255a4" />
 
 
-If you are installing on a recent Apple make sure to select the "Silicon" installers which correspond to the M series of chips.
+## MS Windows Considerations
+
+Microsoft Windows is not the ideal platform for Data Science and Computation although it is the most prevalent type of desktop and laptop available. Conda will still work on Windows systems but one must use the "Anaconda Shell" to create environments. Once you've installed 
+
+
 
