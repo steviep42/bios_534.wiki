@@ -186,6 +186,8 @@ You will see many messages and eventually a new web browser tab will appear with
 
 Once you have selected the Kernel you will see a screen such as the following. In the navigator window you will be able to see the **bios_534** folder which you should double click to enter after which you can see the course notebooks.
 
+<img width="1106" alt="screenshot_872" src="https://github.com/user-attachments/assets/b629e1af-a96a-4eb1-a763-46c6107534ab" />
 
+The next screen you will see will show all the course notebooks. You can double-click the **CH_0_DF.ipynb** notebook name.
 
-<img width="1106" alt="screenshot_872" src="https://github.com/user-attachments/assets/fe9fc722-d88e-45dd-be99-8b2e1a9d2c38" />
+<img width="1081" alt="screenshot_873" src="https://github.com/user-attachments/assets/12526858-f59e-4c46-9d2a-17d6d316741e" />
