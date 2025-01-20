@@ -68,9 +68,6 @@ conda create -n bios534 -c pytorch -c conda-forge python=3.11 scikit-learn jupyt
 
 ```
 
-7) Start JupyterLab
-
-You can start Jupyter lab by doing the following. You will see lots of messages in your PowerShell and a new browser tab. You can double-click the “bios_534-main” folder to enter the repository. 
 
 <img width="442" alt="image" src="https://github.com/user-attachments/assets/11c3ea2a-29a4-46a3-b548-06bfddcd32da" />
 
