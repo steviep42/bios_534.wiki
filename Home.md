@@ -210,4 +210,10 @@ Note that for all this to work you will
 
 1) need to install a version of TeX for your system. For Windows go [here](https://miktex.org/download) and select the Windows installer. For an OSX version of Tex go [here](https://tug.org/mactex/mactex-download.html)  
 
-2) Make sure that your BIOS534 conda environment has both the **pandoc** and **nbconvert** packages. If you followed the
+2) Make sure that your BIOS534 conda environment has both the **pandoc** and **nbconvert** packages. If you followed the instructions above to create your BIOS 534 environment then you have these packages installed already. 
+
+3) If you need to install **nbconvert** and **pandoc** into your environment then do the following once you have activated your bios534 environment
+
+```
+(bios534) $ conda install pandoc nbconvert
+```
