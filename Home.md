@@ -195,3 +195,19 @@ The next screen you will see will show all the course notebooks. You can double-
 You will now see something like this:
 
 <img width="1113" alt="screenshot_874" src="https://github.com/user-attachments/assets/dcfc1f1b-51a6-4c21-a7ca-a65ba97abccd" />
+
+## Creating a PDF From a Notebook
+
+To do this is conceptually quite easy as all you will need to do is use the Jupyter Lab interface to do. Use 
+
+1) **File** menu item and then select 
+2) **Save and Export Notebook As** and then select
+3) PDF
+
+This will create a PDF version of your notebook that you can store locally. 
+
+Note that for all this to work you will 
+
+1) need to install a version of TeX for your system. For Windows go [here](https://miktex.org/download) and select the Windows installer. For an OSX version of Tex go [here](https://tug.org/mactex/mactex-download.html)  
+
+2) Make sure that your BIOS534 conda environment has both the **pandoc** and **nbconvert** packages. If you followed the
