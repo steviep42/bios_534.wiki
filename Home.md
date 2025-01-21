@@ -198,15 +198,7 @@ You will now see something like this:
 
 ## Creating a PDF From a Notebook
 
-To do this is conceptually quite easy as all you will need to do is use the Jupyter Lab interface to do. Use 
-
-1) **File** menu item and then select 
-2) **Save and Export Notebook As** and then select
-3) PDF
-
-This will create a PDF version of your notebook that you can store locally. 
-
-Note that for all this to work you will 
+To do this is conceptually quite easy as all you will need to do is use the Jupyter Lab interface to do. Note that for all this to work you will 
 
 1) need to install a version of TeX for your system. For Windows go [here](https://miktex.org/download) and select the Windows installer. For an OSX version of Tex go [here](https://tug.org/mactex/mactex-download.html)  
 
@@ -217,3 +209,15 @@ Note that for all this to work you will
 ```
 (bios534) $ conda install pandoc nbconvert
 ```
+
+### The procedure to save a notebook to PDF looks like the following. Let's say you want to save the CH_0_DF.ipynb notebook to a PDF. 
+
+1) **File** menu item and then select 
+2) **Save and Export Notebook As** and then select
+3) PDF
+
+<img width="692" alt="screenshot_876" src="https://github.com/user-attachments/assets/7bffdd73-27f1-42c5-8c04-5e5993eed183" />
+
+
+This will create a PDF version of your notebook that you can store locally. 
+
