@@ -224,3 +224,6 @@ The procedure to save a notebook to PDF looks like the following. Let's say you 
 
 This will create a PDF version of your notebook that you can store locally. 
 
+
+<img width="1048" alt="screenshot_878" src="https://github.com/user-attachments/assets/93f2f5ab-c848-4d41-8d8d-c831441d6f4c" />
+
