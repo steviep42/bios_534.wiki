@@ -213,14 +213,14 @@ To do this is conceptually quite easy as all you will need to do is use the Jupy
 
 ### Creating the PDF
 
-The procedure to save a notebook to PDF looks like the following. Let's say you want to save the CH_0_DF.ipynb notebook to a PDF. 
+The procedure to save a notebook to PDF looks like the following. Let's say you want to save the bios_534_template.ipynb notebook to a PDF. 
 
 1) **File** menu item and then select 
 2) **Save and Export Notebook As** and then select
 3) PDF
 
-<img width="692" alt="screenshot_876" src="https://github.com/user-attachments/assets/7bffdd73-27f1-42c5-8c04-5e5993eed183" />
 
+<img width="1077" alt="screenshot_877" src="https://github.com/user-attachments/assets/da964848-f7b0-4fcf-93ad-e83cf32a0880" />
 
 This will create a PDF version of your notebook that you can store locally. 
 
