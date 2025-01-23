@@ -25,6 +25,8 @@ Miniconda is available for Windows, OSX and Linux although most of you will be u
 
 Microsoft Windows is not the ideal platform for Data Science and Computation although it is the most prevalent type of desktop and laptop available. Conda will still work on Windows systems. 
 
+### Starting the conda Shell
+
 One must use the "Anaconda Shell" to create environments. Once you've installed miniconda go to your "Windows Search Bar" and type the word "Anaconda". You will see something like the following:
 
 <center><img width="332" alt="image" src="https://github.com/user-attachments/assets/7d1a61a6-36cd-4aef-83a4-042cd7b56902" /></center>
