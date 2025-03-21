@@ -244,17 +244,34 @@ We think this problem is related to students having both MacTex installed alongs
 - Execute the following commands
 
 ```
-$ export TEXINPUTS="/usr/local/texlive/2025//:"
+(bios534) $ ls -l /usr/local/texlive
+drwxr-xr-x  20 root  wheel  640 Mar 12  2024 2024
+...
+...
+```
 
-# Now covert the file to a .tex file. For example your homework file which is “Homework_2.ipynb”
+Yours might have "2025" or "2024". Whatever the case make note of the number. Now use
+that number in the following commands you will enter in your terminal.
+
+```
+# On my system the relevant folder is "/usr/local/texlive/2025"
+# It's possible that on your system it could be "/usr/local/texlive/2024"
+$ export TEXINPUTS="/usr/local/texlive/2025//:"
+```
+
+So now the following commands will allow you to generate a ".tex" file which can then be used to create a PDF fil.e
+
+```
+# Now covert the file to a .tex file. For example your homework file which is “BIOS_534_Homework_2_Your_Name.ipynb”
 # Make sure you have activated your bios_534 environment in condo
 
 (bios534) $ jupyter nbconvert ―to latex BIOS_534_Homework_2_Your_Name.ipynb
 (bios534) $ pdflatex -interaction=nonstopmode BIOS_534_Homework_2_Your_Name.tex
-
-(You will see lots of lines. The process might stop and present you with a “?” Make. Just keep hitting the return key every time. Eventually it will finish. 
-
-Your PDF file will be in the same folder. 
 ```
 
+You will see lots of lines. The process might stop and present you with a “?” Make. If it does then hust keep hitting the return key every time. Eventually it will finish.  Once it finishes, your PDF file will be in the same folder. 
 
+```
+(bios_534) $ ls BIOS_534_Homework_2_Your_Name.pdf
+BIOS_534_Homework_2_Your_Name.pdf
+```
