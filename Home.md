@@ -231,3 +231,12 @@ This will create a PDF version of your notebook that you can store locally.
 
 <img width="1048" alt="screenshot_878" src="https://github.com/user-attachments/assets/93f2f5ab-c848-4d41-8d8d-c831441d6f4c" />
 
+### Create The PDF on Apple Using The Terminal
+
+It appears that some students have experienced issues on Apple OSX when trying the above method when creating the PDF. That is, when following the above procedure they get directed to a page that mentions things like **colorbox.sty missing** or perhaps others files. 
+
+We think this problem is related to students having both MacTex installed alongside TinyTex which many people install as part of the work with R and RStudio. Rather than ask you to remove TinyTex we have found the following work around:
+
+- 1) Make sure MakTex is installed as indicated above.
+- 2) Open a Terminal Window on your Apple laptop
+
