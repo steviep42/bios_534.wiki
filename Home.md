@@ -252,22 +252,48 @@ drwxr-xr-x  20 root  wheel  640 Mar 12  2024 2024
 ```
 
 Yours might have "2025" or "2024". Whatever the case make note of the number. Now use
-that number in the following commands you will enter in your terminal.
+that number in the following commands you will enter in your terminal. On my system the relevant folder is "/usr/local/texlive/2025". It's possible that on your system it could be "/usr/local/texlive/2024"
 
 ```
-# On my system the relevant folder is "/usr/local/texlive/2025"
-# It's possible that on your system it could be "/usr/local/texlive/2024"
 $ export TEXINPUTS="/usr/local/texlive/2025//:"
 ```
 
 So now the following commands will allow you to generate a ".tex" file which can then be used to create a PDF file. Make sure you have activated your bios534 environment.
 
 ```
-(bios534) $ jupyter nbconvert ―to latex BIOS_534_Homework_2_Your_Name.ipynb
+(bios534) $ jupyter nbconvert --to latex BIOS_534_Homework_2_Your_Name.ipynb
+```
+
+You will then see output such as:
+
+```
+[NbConvertApp] Converting notebook BIOS_534_Homework_2_Your_Name.ipynb to latex
+[NbConvertApp] Writing 20571 bytes to BIOS_534_Homework_2_Your_Name.tex
+```
+
+Then convert the latex file to a PDF file
+
+```
 (bios534) $ pdflatex -interaction=nonstopmode BIOS_534_Homework_2_Your_Name.tex
 ```
 
-You will see lots of lines. The process might stop and present you with a “?” Make. If it does then ust keep hitting the return key every time. Eventually it will finish.  Once it finishes, your PDF file will be in the same folder. 
+You will see lots of lines like the following
+
+```
+This is pdfTeX, Version 3.141592653-2.6-1.40.26 (TeX Live 2024) (preloaded format=pdflatex)
+ restricted \write18 enabled.
+entering extended mode
+(./BIOS_534_Homework_2_Your_Name.tex
+LaTeX2e <2023-11-01> patch level 1
+L3 programming layer <2024-02-20>
+(/usr/local/texlive/2024/texmf-dist/tex/latex/base/article.cls
+..
+..
+Output written on BIOS_534_Homework_2_Your_Name.pdf (1 page, 97770 bytes).
+Transcript written on BIOS_534_Homework_2_Your_Name.log.
+```
+
+The PDF file will now be in the same folder.
 
 ```
 (bios_534) $ ls BIOS_534_Homework_2_Your_Name.pdf
