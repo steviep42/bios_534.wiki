@@ -237,9 +237,10 @@ It appears that some students have experienced issues on Apple OSX when trying t
 
 We think this problem is related to students having both MacTex installed alongside TinyTex which many people install as part of the work with R and RStudio. Rather than ask you to remove TinyTex we have found the following work around:
 
-- Make sure MakTex is installed as indicated above.
+- Make sure MakTex is installed as indicated above
 - Open a Terminal Window on your Apple laptop
-- Navigate to the folder that contains your homework notebook (e.g. BIOS_534_Homework_2_Your_Name.ipynb)
+- Navigate to the folder that contains your homework notebook (e.g. "/Users/myname/Homework")
+- Verify that your homework notebook file is present (e.g. BIOS_534_Homework_2_Your_Name.ipynb)
 - Make sure your bios_534 conda environment has been activated
 - Execute the following commands
 
@@ -259,17 +260,14 @@ that number in the following commands you will enter in your terminal.
 $ export TEXINPUTS="/usr/local/texlive/2025//:"
 ```
 
-So now the following commands will allow you to generate a ".tex" file which can then be used to create a PDF fil.e
+So now the following commands will allow you to generate a ".tex" file which can then be used to create a PDF file. Make sure you have activated your bios534 environment.
 
 ```
-# Now covert the file to a .tex file. For example your homework file which is “BIOS_534_Homework_2_Your_Name.ipynb”
-# Make sure you have activated your bios_534 environment in condo
-
 (bios534) $ jupyter nbconvert ―to latex BIOS_534_Homework_2_Your_Name.ipynb
 (bios534) $ pdflatex -interaction=nonstopmode BIOS_534_Homework_2_Your_Name.tex
 ```
 
-You will see lots of lines. The process might stop and present you with a “?” Make. If it does then hust keep hitting the return key every time. Eventually it will finish.  Once it finishes, your PDF file will be in the same folder. 
+You will see lots of lines. The process might stop and present you with a “?” Make. If it does then ust keep hitting the return key every time. Eventually it will finish.  Once it finishes, your PDF file will be in the same folder. 
 
 ```
 (bios_534) $ ls BIOS_534_Homework_2_Your_Name.pdf
