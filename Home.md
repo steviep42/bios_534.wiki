@@ -239,8 +239,22 @@ We think this problem is related to students having both MacTex installed alongs
 
 - Make sure MakTex is installed as indicated above.
 - Open a Terminal Window on your Apple laptop
-
-
 - Navigate to the folder that contains your homework notebook (e.g. BIOS_534_Homework_2_Your_Name.ipynb)
+- Make sure your bios_534 conda environment has been activated
+- Execute the following commands
+
+```
+$ export TEXINPUTS="/usr/local/texlive/2025//:"
+
+# Now covert the file to a .tex file. For example your homework file which is “Homework_2.ipynb”
+# Make sure you have activated your bios_534 environment in condo
+
+(bios534) $ jupyter nbconvert ―to latex BIOS_534_Homework_2_Your_Name.ipynb
+(bios534) $ pdflatex -interaction=nonstopmode BIOS_534_Homework_2_Your_Name.tex
+
+(You will see lots of lines. The process might stop and present you with a “?” Make. Just keep hitting the return key every time. Eventually it will finish. 
+
+Your PDF file will be in the same folder. 
+```
 
 
