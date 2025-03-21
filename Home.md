@@ -261,6 +261,8 @@ $ export TEXINPUTS="/usr/local/texlive/2025//:"
 So now the following commands will allow you to generate a ".tex" file which can then be used to create a PDF file. Make sure you have activated your bios534 environment.
 
 ```
+#Note there is are two dashes "--" in front of the "to" argument
+
 (bios534) $ jupyter nbconvert --to latex BIOS_534_Homework_2_Your_Name.ipynb
 ```
 
@@ -274,6 +276,8 @@ You will then see output such as:
 Then convert the latex file to a PDF file
 
 ```
+# Note there is a single dash "-" in front of the "interaction" argument
+
 (bios534) $ pdflatex -interaction=nonstopmode BIOS_534_Homework_2_Your_Name.tex
 ```
 
