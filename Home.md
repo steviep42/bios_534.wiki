@@ -255,13 +255,13 @@ Yours might have "2025" or "2024". Whatever the case make note of the number. No
 that number in the following commands you will enter in your terminal. On my system the relevant folder is "/usr/local/texlive/2025". It's possible that on your system it could be "/usr/local/texlive/2024"
 
 ```
-$ export TEXINPUTS="/usr/local/texlive/2025//:"
+(bios534) $ export TEXINPUTS="/usr/local/texlive/2025//:"
 ```
 
 So now the following commands will allow you to generate a ".tex" file which can then be used to create a PDF file. Make sure you have activated your bios534 environment.
 
 ```
-#Note there is are two dashes "--" in front of the "to" argument
+# Note there is are two dashes "--" in front of the "to" argument
 
 (bios534) $ jupyter nbconvert --to latex BIOS_534_Homework_2_Your_Name.ipynb
 ```
