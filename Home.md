@@ -237,6 +237,10 @@ It appears that some students have experienced issues on Apple OSX when trying t
 
 We think this problem is related to students having both MacTex installed alongside TinyTex which many people install as part of the work with R and RStudio. Rather than ask you to remove TinyTex we have found the following work around:
 
-- 1) Make sure MakTex is installed as indicated above.
-- 2) Open a Terminal Window on your Apple laptop
+- Make sure MakTex is installed as indicated above.
+- Open a Terminal Window on your Apple laptop
+
+
+- Navigate to the folder that contains your homework notebook (e.g. BIOS_534_Homework_2_Your_Name.ipynb)
+
 
